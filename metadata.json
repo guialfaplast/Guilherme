@@ -1,0 +1,7 @@
+{
+  "name": "ALFAFLOW CLICHERIA",
+  "description": "Sistema avançado de gestão de ordens para clicheria, com OCR inteligente, fila de trabalho sincronizada e geração de PDFs profissionais.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
